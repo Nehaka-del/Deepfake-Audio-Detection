@@ -221,3 +221,67 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Deepfake Audio Detection - Project exclusions
+
+# Audio datasets
+*.flac
+*.wav
+*.mp3
+*.ogg
+*.m4a
+dataset/train/
+dataset/dev/
+dataset/eval/
+dataset/raw/
+
+# Extracted features and checkpoints
+*.npy
+features/checkpoints/
+features/normalized/
+
+# Trained model weights
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.tflite
+*.onnx
+**/saved_model/
+
+# Large compressed files
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Python environments and caches
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+.streamlit/secrets.toml
+
+# Temporary files
+temp/
+tmp/
+logs/
+*.log
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
