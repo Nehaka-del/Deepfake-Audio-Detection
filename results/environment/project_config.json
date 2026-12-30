@@ -1,0 +1,25 @@
+{
+    "random_seed": 42,
+    "sample_rate": 16000,
+    "duration_seconds": 4,
+    "mfcc_input_shape": [
+        40,
+        251,
+        1
+    ],
+    "logmel_input_shape": [
+        128,
+        251,
+        1
+    ],
+    "label_mapping": {
+        "bonafide": 0,
+        "spoof": 1
+    },
+    "batch_size": 32,
+    "max_epochs": 30,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "loss": "binary_crossentropy",
+    "feature_status": "Awaiting Member 1"
+}

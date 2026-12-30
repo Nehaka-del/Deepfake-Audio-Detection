@@ -1,0 +1,9 @@
+{
+    "feature_type": "logmel",
+    "threshold": 0.8134583234786987,
+    "development_eer": 0.002000000000000001,
+    "development_eer_percent": 0.2000000000000001,
+    "development_auc": 0.999964,
+    "false_positive_rate": 0.002,
+    "false_negative_rate": 0.0020000000000000018
+}
