@@ -84,3 +84,20 @@ demonstration, not production-level authentication.
 - Inference configuration
 - Preprocessing files
 - CNN implementation notebook
+## 9. Additional Final Analysis
+
+- Both trained models passed reload and prediction
+  consistency tests on 32 evaluation recordings.
+- MFCC inference time: 16.53 ms per sample.
+- Log-Mel inference time: 21.10 ms per sample.
+- Both models contain 110,209 parameters.
+- Attack-wise recall was calculated for A07–A19.
+- Both models struggled with several unseen attacks.
+- EER values are approximate equal-error operating points.
+- Log-Mel remains the development-selected model.
+- Evaluation results were not used to change thresholds
+  or model selection.
+- Training scheduler and recovery settings differed
+  slightly between the two runs.
+- Sigmoid scores are not necessarily calibrated probabilities.
+- This system is an academic research prototype.

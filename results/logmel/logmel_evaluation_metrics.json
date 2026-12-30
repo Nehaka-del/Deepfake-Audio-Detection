@@ -1,0 +1,19 @@
+{
+    "Model": "logmel",
+    "Threshold": 0.8134583234786987,
+    "Accuracy": 0.6294728216334335,
+    "Balanced_Accuracy": 0.7829063587472319,
+    "Precision": 0.9983429991714996,
+    "Recall": 0.5718127174944638,
+    "F1_Score": 0.727144724932113,
+    "EER_Percent": 18.46385637456501,
+    "AUC": 0.8820324264473267,
+    "Specificity": 0.994,
+    "Average_Precision": 0.9811751580407067,
+    "FAR": 0.4281872825055362,
+    "FRR": 0.006,
+    "True_Negatives": 994,
+    "False_Positives": 6,
+    "False_Negatives": 2707,
+    "True_Positives": 3615
+}
