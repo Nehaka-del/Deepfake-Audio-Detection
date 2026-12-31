@@ -1,0 +1,10 @@
+{
+    "selected_model": "logmel",
+    "selection_dataset": "development",
+    "selection_criterion": "Lowest EER, then highest AUC",
+    "threshold": 0.8134583234786987,
+    "development_eer_percent": 0.2000000000000001,
+    "development_auc": 0.999964,
+    "selection_finalized": true,
+    "evaluation_data_used": false
+}

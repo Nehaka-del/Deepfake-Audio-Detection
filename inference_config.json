@@ -1,0 +1,56 @@
+{
+    "project": "Deepfake Audio Detection",
+    "selected_model": "logmel",
+    "selection_dataset": "development",
+    "selection_finalized": true,
+    "label_mapping": {
+        "0": "bonafide",
+        "1": "spoof"
+    },
+    "score_meaning": "Sigmoid spoof score; not necessarily calibrated",
+    "decision_rule": "score >= threshold means spoof",
+    "models": {
+        "mfcc": {
+            "model_path": "models/mfcc/mfcc_cnn.keras",
+            "input_shape": [
+                40,
+                251,
+                1
+            ],
+            "threshold": 0.9268825054168701
+        },
+        "logmel": {
+            "model_path": "models/logmel/logmel_cnn.keras",
+            "input_shape": [
+                128,
+                251,
+                1
+            ],
+            "threshold": 0.8134583234786987
+        }
+    },
+    "preprocessing": {
+        "normalization": "training-only statistics",
+        "normalization_file": "normalization.npz",
+        "config_file": "preprocessing_config.json",
+        "preprocessing_script": "preprocessing.py"
+    },
+    "retraining_required": false,
+    "threshold_retuning_required": false,
+    "evaluation_limitations": {
+        "logmel_accuracy": 0.6294728216334335,
+        "logmel_missed_spoof_recordings": 2707,
+        "recommended_use": "Research prototype only"
+    },
+    "library_versions": {
+        "tensorflow": "2.22.0",
+        "keras": "3.15.1",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "matplotlib": "3.10.0",
+        "seaborn": "0.13.2",
+        "scikit-learn": "1.6.1",
+        "psutil": "5.9.5"
+    },
+    "selection_policy": "Lowest development EER, then highest AUC"
+}

@@ -1,0 +1,9 @@
+{
+    "feature_type": "mfcc",
+    "threshold": 0.9268825054168701,
+    "development_eer": 0.016000000000000007,
+    "development_eer_percent": 1.6000000000000008,
+    "development_auc": 0.9990368888888889,
+    "false_positive_rate": 0.016,
+    "false_negative_rate": 0.016000000000000014
+}
