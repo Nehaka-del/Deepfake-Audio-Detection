@@ -1,0 +1,82 @@
+{
+    "project_title": "AI-Based Deepfake Audio Detection Using Deep Neural Networks",
+    "dataset": "ASVspoof 2019 Logical Access",
+    "dataset_type": "Custom subset",
+    "total_recordings": 17482,
+    "splits": {
+        "train": 5160,
+        "dev": 5000,
+        "eval": 7322
+    },
+    "label_mapping": {
+        "bonafide": 0,
+        "spoof": 1
+    },
+    "audio_preprocessing": {
+        "sample_rate": 16000,
+        "duration": 4,
+        "num_samples": 64000,
+        "n_fft": 512,
+        "win_length": 400,
+        "hop_length": 256,
+        "n_mfcc": 40,
+        "n_mels": 128,
+        "n_frames": 251,
+        "center": true,
+        "label_mapping": {
+            "bonafide": 0,
+            "spoof": 1
+        },
+        "seed": 42
+    },
+    "feature_shapes": {
+        "mfcc": [
+            40,
+            251,
+            1
+        ],
+        "log_mel": [
+            128,
+            251,
+            1
+        ]
+    },
+    "feature_dtype": "float32",
+    "label_dtype": "int32",
+    "normalization": {
+        "method": "Per-band Z-score",
+        "statistics_source": "Training dataset only",
+        "file": "normalization.npz"
+    },
+    "feature_directory": "features/normalized",
+    "manifest": "dataset/available_manifest.csv",
+    "feature_files": {
+        "train": {
+            "mfcc": "X_train_mfcc.npy",
+            "log_mel": "X_train_mel.npy",
+            "labels": "y_train.npy",
+            "audio_ids": "train_audio_ids.npy"
+        },
+        "dev": {
+            "mfcc": "X_dev_mfcc.npy",
+            "log_mel": "X_dev_mel.npy",
+            "labels": "y_dev.npy",
+            "audio_ids": "dev_audio_ids.npy"
+        },
+        "eval": {
+            "mfcc": "X_eval_mfcc.npy",
+            "log_mel": "X_eval_mel.npy",
+            "labels": "y_eval.npy",
+            "audio_ids": "eval_audio_ids.npy"
+        }
+    },
+    "library_versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "librosa": "0.11.0",
+        "soundfile": "0.14.0",
+        "scipy": "1.16.3"
+    },
+    "run_id": "9e590c28d64624b7",
+    "random_seed": 42
+}

@@ -1,0 +1,17 @@
+{
+    "sample_rate": 16000,
+    "duration": 4,
+    "num_samples": 64000,
+    "n_fft": 512,
+    "win_length": 400,
+    "hop_length": 256,
+    "n_mfcc": 40,
+    "n_mels": 128,
+    "n_frames": 251,
+    "center": true,
+    "label_mapping": {
+        "bonafide": 0,
+        "spoof": 1
+    },
+    "seed": 42
+}
